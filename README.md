@@ -2,9 +2,9 @@
 <h1>Hi there, I'm Xiang Zhang! 👋</h1>
 
 > [!TIP]
-> ⏳ Year Progress { ████████████████████████████████████████████████████████▁▁ } 94.93 %
+> ⏳ Year Progress { ████████████████████████████████████████████████████████▁▁ } 95.22 %
 >
-> ⏰ Updated on Sun, 13 Dec 2026 12:12:48 GMT
+> ⏰ Updated on Mon, 14 Dec 2026 13:00:09 GMT
 
 ### About me
 * I am currently studying at the School of Computer Science and Technology, Tongji University
